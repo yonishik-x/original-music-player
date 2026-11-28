@@ -30,6 +30,7 @@ README.md           このファイル
 - **THE BOATMAN'S STEADY WATCH**（`audio/boatman/`）— シーシャンティ、ゆっくり版（98 BPM、2分39秒）
 - **THE MORNING MOMENTUM**（`audio/momentum/`）— ジャズピアノポップス（126 BPM、2分49秒）
 - **Sunlight on the Drafting Table**（`audio/drafting/`）— ジャズピアノポップス（108 BPM、2分53秒）
+- **CONTINUOUS**（`audio/continuous/`）— アコースティック・フォーク（100 BPM、2分53秒）
 
 いずれも Gemini（Lyria）で生成したインストゥルメンタル。各曲のプロンプトと音源リンクは `tracks/` に記録。
 
