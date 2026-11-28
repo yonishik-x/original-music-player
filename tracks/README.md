@@ -24,3 +24,4 @@
 | 2026-11-26 | OLD TIMBER DECK | [2026-11-26-old-timber-deck.md](2026-11-26-old-timber-deck.md) |
 | 2026-11-27 | Sunlight on the Drafting Table | [2026-11-27-sunlight-on-the-drafting-table.md](2026-11-27-sunlight-on-the-drafting-table.md) |
 | 2026-11-28 | SALT-STAINED TIMBER | [2026-11-28-salt-stained-timber.md](2026-11-28-salt-stained-timber.md) |
+| 2026-11-29 | CONTINUOUS | [2026-11-29-continuous.md](2026-11-29-continuous.md) |
