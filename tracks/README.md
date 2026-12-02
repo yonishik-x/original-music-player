@@ -27,3 +27,4 @@
 | 2026-11-29 | CONTINUOUS | [2026-11-29-continuous.md](2026-11-29-continuous.md) |
 | 2026-11-30 | THE SECOND CUP | [2026-11-30-the-second-cup.md](2026-11-30-the-second-cup.md) |
 | 2026-12-01 | PAPER AND PINE | [2026-12-01-paper-and-pine.md](2026-12-01-paper-and-pine.md) |
+| 2026-12-03 | THE MIDDAY LEDGER | [2026-12-03-the-midday-ledger.md](2026-12-03-the-midday-ledger.md) |
