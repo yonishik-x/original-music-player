@@ -31,6 +31,7 @@ README.md           このファイル
 - **THE MORNING MOMENTUM**（`audio/momentum/`）— ジャズピアノポップス（126 BPM、2分49秒）
 - **Sunlight on the Drafting Table**（`audio/drafting/`）— ジャズピアノポップス（108 BPM、2分53秒）
 - **CONTINUOUS**（`audio/continuous/`）— アコースティック・フォーク（100 BPM、2分53秒）
+- **THE MIDDAY LEDGER**（`audio/ledger/`）— ジャズピアノポップス＋ストリングス（116 BPM、3分0秒）
 
 いずれも Gemini（Lyria）で生成したインストゥルメンタル。各曲のプロンプトと音源リンクは `tracks/` に記録。
 
