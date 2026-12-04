@@ -32,6 +32,7 @@ README.md           このファイル
 - **Sunlight on the Drafting Table**（`audio/drafting/`）— ジャズピアノポップス（108 BPM、2分53秒）
 - **CONTINUOUS**（`audio/continuous/`）— アコースティック・フォーク（100 BPM、2分53秒）
 - **THE MIDDAY LEDGER**（`audio/ledger/`）— ジャズピアノポップス＋ストリングス（116 BPM、3分0秒）
+- **TIDES AND TIMBER**（`audio/timber/`）— シーシャンティ、長調（122 BPM、2分59秒）
 
 いずれも Gemini（Lyria）で生成したインストゥルメンタル。各曲のプロンプトと音源リンクは `tracks/` に記録。
 
