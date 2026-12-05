@@ -29,3 +29,4 @@
 | 2026-12-01 | PAPER AND PINE | [2026-12-01-paper-and-pine.md](2026-12-01-paper-and-pine.md) |
 | 2026-12-03 | THE MIDDAY LEDGER | [2026-12-03-the-midday-ledger.md](2026-12-03-the-midday-ledger.md) |
 | 2026-12-04 | TIDES AND TIMBER | [2026-12-04-tides-and-timber.md](2026-12-04-tides-and-timber.md) |
+| 2026-12-05 | The Softest Hour | [2026-12-05-the-softest-hour.md](2026-12-05-the-softest-hour.md) |
