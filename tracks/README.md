@@ -35,3 +35,4 @@
 | 2026-12-06 | SUNDAY MORNING PACE | [2026-12-06-sunday-morning-pace.md](2026-12-06-sunday-morning-pace.md) |
 | 2026-12-07 | SUNLIGHT ON THE GLASS | [2026-12-07-sunlight-on-the-glass.md](2026-12-07-sunlight-on-the-glass.md) |
 | 2026-12-07 | Morning on the Porch | [2026-12-07-morning-on-the-porch.md](2026-12-07-morning-on-the-porch.md) |
+| 2026-12-07 | Morning Coffee Routine | [2026-12-07-morning-coffee-routine.md](2026-12-07-morning-coffee-routine.md) |
