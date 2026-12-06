@@ -34,6 +34,7 @@ README.md           このファイル
 - **THE MIDDAY LEDGER**（`audio/ledger/`）— ジャズピアノポップス＋ストリングス（116 BPM、3分0秒）
 - **TIDES AND TIMBER**（`audio/timber/`）— シーシャンティ、長調（122 BPM、2分59秒）
 - **The Softest Hour**（`audio/softest/`）— アコースティック・フォーク（96 BPM、2分59秒）
+- **SUNDAY MORNING PACE**（`audio/pace/`）— ジャズピアノポップス＋チェロ（124 BPM、3分1秒）
 
 いずれも Gemini（Lyria）で生成したインストゥルメンタル。各曲のプロンプトと音源リンクは `tracks/` に記録。
 
