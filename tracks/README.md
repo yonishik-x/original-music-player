@@ -30,3 +30,5 @@
 | 2026-12-03 | THE MIDDAY LEDGER | [2026-12-03-the-midday-ledger.md](2026-12-03-the-midday-ledger.md) |
 | 2026-12-04 | TIDES AND TIMBER | [2026-12-04-tides-and-timber.md](2026-12-04-tides-and-timber.md) |
 | 2026-12-05 | The Softest Hour | [2026-12-05-the-softest-hour.md](2026-12-05-the-softest-hour.md) |
+| 2026-12-06 | Sunlight on the Table | [2026-12-06-sunlight-on-the-table.md](2026-12-06-sunlight-on-the-table.md) |
+| 2026-12-06 | The Steady Climb | [2026-12-06-the-steady-climb.md](2026-12-06-the-steady-climb.md) |
