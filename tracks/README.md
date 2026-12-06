@@ -33,3 +33,5 @@
 | 2026-12-06 | Sunlight on the Table | [2026-12-06-sunlight-on-the-table.md](2026-12-06-sunlight-on-the-table.md) |
 | 2026-12-06 | The Steady Climb | [2026-12-06-the-steady-climb.md](2026-12-06-the-steady-climb.md) |
 | 2026-12-06 | SUNDAY MORNING PACE | [2026-12-06-sunday-morning-pace.md](2026-12-06-sunday-morning-pace.md) |
+| 2026-12-07 | SUNLIGHT ON THE GLASS | [2026-12-07-sunlight-on-the-glass.md](2026-12-07-sunlight-on-the-glass.md) |
+| 2026-12-07 | Morning on the Porch | [2026-12-07-morning-on-the-porch.md](2026-12-07-morning-on-the-porch.md) |
