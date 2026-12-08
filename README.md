@@ -35,7 +35,7 @@ README.md           このファイル
 - **TIDES AND TIMBER**（`audio/timber/`）— シーシャンティ、長調（122 BPM、2分59秒）
 - **The Softest Hour**（`audio/softest/`）— アコースティック・フォーク（96 BPM、2分59秒）
 - **SUNDAY MORNING PACE**（`audio/pace/`）— ジャズピアノポップス＋チェロ（124 BPM、3分1秒）
-- **ACROSS THE WOODEN FLOOR**（`audio/floor/`）— アコースティック・フォーク＋ハーモニカ（88 BPM、2分57秒）
+- **ACROSS THE WOODEN FLOOR**（`audio/floor/`）— アコースティック・フォーク＋ハーモニカ（88 BPM、2分56秒）
 
 いずれも Gemini（Lyria）で生成したインストゥルメンタル。各曲のプロンプトと音源リンクは `tracks/` に記録。
 
