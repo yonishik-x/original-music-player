@@ -38,3 +38,5 @@
 | 2026-12-07 | Morning Coffee Routine | [2026-12-07-morning-coffee-routine.md](2026-12-07-morning-coffee-routine.md) |
 | 2026-12-08 | THE IRON-BOUND DECK | [2026-12-08-the-iron-bound-deck.md](2026-12-08-the-iron-bound-deck.md) |
 | 2026-12-08 | ACROSS THE WOODEN FLOOR | [2026-12-08-across-the-wooden-floor.md](2026-12-08-across-the-wooden-floor.md) |
+| 2026-12-09 | THE PAPER TRAIL | [2026-12-09-the-paper-trail.md](2026-12-09-the-paper-trail.md) |
+| 2026-12-09 | SALT ON THE DECK | [2026-12-09-salt-on-the-deck.md](2026-12-09-salt-on-the-deck.md) |
