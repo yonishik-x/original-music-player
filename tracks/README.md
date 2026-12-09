@@ -40,3 +40,5 @@
 | 2026-12-08 | ACROSS THE WOODEN FLOOR | [2026-12-08-across-the-wooden-floor.md](2026-12-08-across-the-wooden-floor.md) |
 | 2026-12-09 | THE PAPER TRAIL | [2026-12-09-the-paper-trail.md](2026-12-09-the-paper-trail.md) |
 | 2026-12-09 | SALT ON THE DECK | [2026-12-09-salt-on-the-deck.md](2026-12-09-salt-on-the-deck.md) |
+| 2026-12-10 | Patterns in the Morning | [2026-12-10-patterns-in-the-morning.md](2026-12-10-patterns-in-the-morning.md) |
+| 2026-12-10 | COFFEE AND EARLY MOTION | [2026-12-10-coffee-and-early-motion.md](2026-12-10-coffee-and-early-motion.md) |
