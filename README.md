@@ -36,6 +36,7 @@ README.md           このファイル
 - **The Softest Hour**（`audio/softest/`）— アコースティック・フォーク（96 BPM、2分59秒）
 - **SUNDAY MORNING PACE**（`audio/pace/`）— ジャズピアノポップス＋チェロ（124 BPM、3分1秒）
 - **ACROSS THE WOODEN FLOOR**（`audio/floor/`）— アコースティック・フォーク＋ハーモニカ（88 BPM、2分56秒）
+- **Patterns in the Morning**（`audio/patterns/`）— アコースティック・フォーク＋バンジョー＋ハーモニカ（100 BPM、2分54秒）
 
 いずれも Gemini（Lyria）で生成したインストゥルメンタル。各曲のプロンプトと音源リンクは `tracks/` に記録。
 
