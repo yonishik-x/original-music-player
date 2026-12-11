@@ -42,3 +42,5 @@
 | 2026-12-09 | SALT ON THE DECK | [2026-12-09-salt-on-the-deck.md](2026-12-09-salt-on-the-deck.md) |
 | 2026-12-10 | Patterns in the Morning | [2026-12-10-patterns-in-the-morning.md](2026-12-10-patterns-in-the-morning.md) |
 | 2026-12-10 | COFFEE AND EARLY MOTION | [2026-12-10-coffee-and-early-motion.md](2026-12-10-coffee-and-early-motion.md) |
+| 2026-12-11 | SALT AND SINEW | [2026-12-11-salt-and-sinew.md](2026-12-11-salt-and-sinew.md) |
+| 2026-12-11 | SUNLIGHT ON CEDAR | [2026-12-11-sunlight-on-cedar.md](2026-12-11-sunlight-on-cedar.md) |
