@@ -44,3 +44,5 @@
 | 2026-12-10 | COFFEE AND EARLY MOTION | [2026-12-10-coffee-and-early-motion.md](2026-12-10-coffee-and-early-motion.md) |
 | 2026-12-11 | SALT AND SINEW | [2026-12-11-salt-and-sinew.md](2026-12-11-salt-and-sinew.md) |
 | 2026-12-11 | SUNLIGHT ON CEDAR | [2026-12-11-sunlight-on-cedar.md](2026-12-11-sunlight-on-cedar.md) |
+| 2026-12-12 | COFFEE AND SUNLIGHT | [2026-12-12-coffee-and-sunlight.md](2026-12-12-coffee-and-sunlight.md) |
+| 2026-12-12 | Sunlight Across the Countertop | [2026-12-12-sunlight-across-the-countertop.md](2026-12-12-sunlight-across-the-countertop.md) |
