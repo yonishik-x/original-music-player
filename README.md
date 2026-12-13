@@ -38,6 +38,7 @@ README.md           このファイル
 - **ACROSS THE WOODEN FLOOR**（`audio/floor/`）— アコースティック・フォーク＋ハーモニカ（88 BPM、2分56秒）
 - **Patterns in the Morning**（`audio/patterns/`）— アコースティック・フォーク＋バンジョー＋ハーモニカ（100 BPM、2分54秒）
 - **Sunlight Across the Countertop**（`audio/countertop/`）— ジャズピアノポップス＋バンジョー（112 BPM、3分0秒）
+- **SUNDAY AFTERNOON MOMENTUM**（`audio/afternoon/`）— ジャズピアノポップス＋バンジョー＋フィンガースナップ（120 BPM、2分59秒）
 
 いずれも Gemini（Lyria）で生成したインストゥルメンタル。各曲のプロンプトと音源リンクは `tracks/` に記録。
 
