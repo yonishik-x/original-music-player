@@ -50,3 +50,5 @@
 | 2026-12-13 | EIGHT BELLS RISING | [2026-12-13-eight-bells-rising.md](2026-12-13-eight-bells-rising.md) |
 | 2026-12-14 | BEFORE THE WORLD WAKES | [2026-12-14-before-the-world-wakes.md](2026-12-14-before-the-world-wakes.md) |
 | 2026-12-14 | SUNLIGHT ON THE KEYS | [2026-12-14-sunlight-on-the-keys.md](2026-12-14-sunlight-on-the-keys.md) |
+| 2026-12-15 | THE BOWLINE KNOT | [2026-12-15-the-bowline-knot.md](2026-12-15-the-bowline-knot.md) |
+| 2026-12-15 | TIPTOE ACROSS THE GRAIN | [2026-12-15-tiptoe-across-the-grain.md](2026-12-15-tiptoe-across-the-grain.md) |
