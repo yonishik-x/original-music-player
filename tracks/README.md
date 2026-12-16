@@ -52,3 +52,5 @@
 | 2026-12-14 | SUNLIGHT ON THE KEYS | [2026-12-14-sunlight-on-the-keys.md](2026-12-14-sunlight-on-the-keys.md) |
 | 2026-12-15 | THE BOWLINE KNOT | [2026-12-15-the-bowline-knot.md](2026-12-15-the-bowline-knot.md) |
 | 2026-12-15 | TIPTOE ACROSS THE GRAIN | [2026-12-15-tiptoe-across-the-grain.md](2026-12-15-tiptoe-across-the-grain.md) |
+| 2026-12-16 | COFFEE AND KEYS | [2026-12-16-coffee-and-keys.md](2026-12-16-coffee-and-keys.md) |
+| 2026-12-16 | THE IRON ROW | [2026-12-16-the-iron-row.md](2026-12-16-the-iron-row.md) |
