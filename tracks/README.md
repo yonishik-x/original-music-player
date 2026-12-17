@@ -54,3 +54,5 @@
 | 2026-12-15 | TIPTOE ACROSS THE GRAIN | [2026-12-15-tiptoe-across-the-grain.md](2026-12-15-tiptoe-across-the-grain.md) |
 | 2026-12-16 | COFFEE AND KEYS | [2026-12-16-coffee-and-keys.md](2026-12-16-coffee-and-keys.md) |
 | 2026-12-16 | THE IRON ROW | [2026-12-16-the-iron-row.md](2026-12-16-the-iron-row.md) |
+| 2026-12-17 | NOTES FROM THE OPEN WINDOW | [2026-12-17-notes-from-the-open-window.md](2026-12-17-notes-from-the-open-window.md) |
+| 2026-12-17 | TUESDAY MORNING FLOW | [2026-12-17-tuesday-morning-flow.md](2026-12-17-tuesday-morning-flow.md) |
