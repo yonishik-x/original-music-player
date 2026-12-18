@@ -56,3 +56,5 @@
 | 2026-12-16 | THE IRON ROW | [2026-12-16-the-iron-row.md](2026-12-16-the-iron-row.md) |
 | 2026-12-17 | NOTES FROM THE OPEN WINDOW | [2026-12-17-notes-from-the-open-window.md](2026-12-17-notes-from-the-open-window.md) |
 | 2026-12-17 | TUESDAY MORNING FLOW | [2026-12-17-tuesday-morning-flow.md](2026-12-17-tuesday-morning-flow.md) |
+| 2026-12-18 | TEN MILES BEFORE NOON | [2026-12-18-ten-miles-before-noon.md](2026-12-18-ten-miles-before-noon.md) |
+| 2026-12-18 | Sunlight on the Pine | [2026-12-18-sunlight-on-the-pine.md](2026-12-18-sunlight-on-the-pine.md) |
