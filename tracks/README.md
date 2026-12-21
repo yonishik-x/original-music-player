@@ -58,3 +58,9 @@
 | 2026-12-17 | TUESDAY MORNING FLOW | [2026-12-17-tuesday-morning-flow.md](2026-12-17-tuesday-morning-flow.md) |
 | 2026-12-18 | TEN MILES BEFORE NOON | [2026-12-18-ten-miles-before-noon.md](2026-12-18-ten-miles-before-noon.md) |
 | 2026-12-18 | Sunlight on the Pine | [2026-12-18-sunlight-on-the-pine.md](2026-12-18-sunlight-on-the-pine.md) |
+| 2026-12-19 | SALTWATER STOMP | [2026-12-19-saltwater-stomp.md](2026-12-19-saltwater-stomp.md) |
+| 2026-12-19 | Sunlight on the Floorboards | [2026-12-19-sunlight-on-the-floorboards.md](2026-12-19-sunlight-on-the-floorboards.md) |
+| 2026-12-20 | Morning Glass | [2026-12-20-morning-glass.md](2026-12-20-morning-glass.md) |
+| 2026-12-20 | SALT AND TIMBER | [2026-12-20-salt-and-timber.md](2026-12-20-salt-and-timber.md) |
+| 2026-12-21 | Morning Coffee at Nine | [2026-12-21-morning-coffee-at-nine.md](2026-12-21-morning-coffee-at-nine.md) |
+| 2026-12-21 | STEPS TOWARD NOON | [2026-12-21-steps-toward-noon.md](2026-12-21-steps-toward-noon.md) |
