@@ -64,3 +64,9 @@
 | 2026-12-20 | SALT AND TIMBER | [2026-12-20-salt-and-timber.md](2026-12-20-salt-and-timber.md) |
 | 2026-12-21 | Morning Coffee at Nine | [2026-12-21-morning-coffee-at-nine.md](2026-12-21-morning-coffee-at-nine.md) |
 | 2026-12-21 | STEPS TOWARD NOON | [2026-12-21-steps-toward-noon.md](2026-12-21-steps-toward-noon.md) |
+| 2026-12-22 | BOOTS ON THE DECK | [2026-12-22-boots-on-the-deck.md](2026-12-22-boots-on-the-deck.md) |
+| 2026-12-22 | THE COFFEE RUN | [2026-12-22-the-coffee-run.md](2026-12-22-the-coffee-run.md) |
+| 2026-12-23 | Patterns in the Grain | [2026-12-23-patterns-in-the-grain.md](2026-12-23-patterns-in-the-grain.md) |
+| 2026-12-23 | Saltwater Stride | [2026-12-23-saltwater-stride.md](2026-12-23-saltwater-stride.md) |
+| 2026-12-24 | 3 O'Clock Clarity | [2026-12-24-3-o-clock-clarity.md](2026-12-24-3-o-clock-clarity.md) |
+| 2026-12-24 | Sunlight on the Cedar | [2026-12-24-sunlight-on-the-cedar.md](2026-12-24-sunlight-on-the-cedar.md) |
