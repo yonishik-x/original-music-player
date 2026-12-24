@@ -70,3 +70,5 @@
 | 2026-12-23 | Saltwater Stride | [2026-12-23-saltwater-stride.md](2026-12-23-saltwater-stride.md) |
 | 2026-12-24 | 3 O'Clock Clarity | [2026-12-24-3-o-clock-clarity.md](2026-12-24-3-o-clock-clarity.md) |
 | 2026-12-24 | Sunlight on the Cedar | [2026-12-24-sunlight-on-the-cedar.md](2026-12-24-sunlight-on-the-cedar.md) |
+| 2026-12-25 | Timber and Tide | [2026-12-25-timber-and-tide.md](2026-12-25-timber-and-tide.md) |
+| 2026-12-25 | Through the Open Window | [2026-12-25-through-the-open-window.md](2026-12-25-through-the-open-window.md) |
