@@ -72,3 +72,5 @@
 | 2026-12-24 | Sunlight on the Cedar | [2026-12-24-sunlight-on-the-cedar.md](2026-12-24-sunlight-on-the-cedar.md) |
 | 2026-12-25 | Timber and Tide | [2026-12-25-timber-and-tide.md](2026-12-25-timber-and-tide.md) |
 | 2026-12-25 | Through the Open Window | [2026-12-25-through-the-open-window.md](2026-12-25-through-the-open-window.md) |
+| 2026-12-26 | Morning on the Porch | [2026-12-26-morning-on-the-porch.md](2026-12-26-morning-on-the-porch.md) |
+| 2026-12-26 | HEAVY BOOTS ON THE DECK | [2026-12-26-heavy-boots-on-the-deck.md](2026-12-26-heavy-boots-on-the-deck.md) |
