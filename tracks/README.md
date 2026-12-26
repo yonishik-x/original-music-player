@@ -74,3 +74,5 @@
 | 2026-12-25 | Through the Open Window | [2026-12-25-through-the-open-window.md](2026-12-25-through-the-open-window.md) |
 | 2026-12-26 | Morning on the Porch | [2026-12-26-morning-on-the-porch.md](2026-12-26-morning-on-the-porch.md) |
 | 2026-12-26 | HEAVY BOOTS ON THE DECK | [2026-12-26-heavy-boots-on-the-deck.md](2026-12-26-heavy-boots-on-the-deck.md) |
+| 2026-12-27 | BOOTS ON THE DECK | [2026-12-27-boots-on-the-deck.md](2026-12-27-boots-on-the-deck.md) |
+| 2026-12-27 | WHERE THE SUNLIGHT SETTLES | [2026-12-27-where-the-sunlight-settles.md](2026-12-27-where-the-sunlight-settles.md) |
