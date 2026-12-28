@@ -78,3 +78,5 @@
 | 2026-12-27 | WHERE THE SUNLIGHT SETTLES | [2026-12-27-where-the-sunlight-settles.md](2026-12-27-where-the-sunlight-settles.md) |
 | 2026-12-28 | Midday Promenade | [2026-12-28-midday-promenade.md](2026-12-28-midday-promenade.md) |
 | 2026-12-28 | HIGH TIDE AT NOON | [2026-12-28-high-tide-at-noon.md](2026-12-28-high-tide-at-noon.md) |
+| 2026-12-29 | Corner Table Rhythms | [2026-12-29-corner-table-rhythms.md](2026-12-29-corner-table-rhythms.md) |
+| 2026-12-29 | Salt, Sweat, and Spruce | [2026-12-29-salt-sweat-and-spruce.md](2026-12-29-salt-sweat-and-spruce.md) |
