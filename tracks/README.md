@@ -80,3 +80,5 @@
 | 2026-12-28 | HIGH TIDE AT NOON | [2026-12-28-high-tide-at-noon.md](2026-12-28-high-tide-at-noon.md) |
 | 2026-12-29 | Corner Table Rhythms | [2026-12-29-corner-table-rhythms.md](2026-12-29-corner-table-rhythms.md) |
 | 2026-12-29 | Salt, Sweat, and Spruce | [2026-12-29-salt-sweat-and-spruce.md](2026-12-29-salt-sweat-and-spruce.md) |
+| 2026-12-30 | Sunlight Through the Canopy | [2026-12-30-sunlight-through-the-canopy.md](2026-12-30-sunlight-through-the-canopy.md) |
+| 2026-12-30 | STEPS ON THE SIDEWALK | [2026-12-30-steps-on-the-sidewalk.md](2026-12-30-steps-on-the-sidewalk.md) |
