@@ -82,3 +82,5 @@
 | 2026-12-29 | Salt, Sweat, and Spruce | [2026-12-29-salt-sweat-and-spruce.md](2026-12-29-salt-sweat-and-spruce.md) |
 | 2026-12-30 | Sunlight Through the Canopy | [2026-12-30-sunlight-through-the-canopy.md](2026-12-30-sunlight-through-the-canopy.md) |
 | 2026-12-30 | STEPS ON THE SIDEWALK | [2026-12-30-steps-on-the-sidewalk.md](2026-12-30-steps-on-the-sidewalk.md) |
+| 2026-12-31 | THE ARCHITECTURE OF MORNING | [2026-12-31-the-architecture-of-morning.md](2026-12-31-the-architecture-of-morning.md) |
+| 2026-12-31 | WEST OF THE WHARF | [2026-12-31-west-of-the-wharf.md](2026-12-31-west-of-the-wharf.md) |
