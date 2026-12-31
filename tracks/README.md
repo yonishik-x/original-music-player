@@ -84,3 +84,5 @@
 | 2026-12-30 | STEPS ON THE SIDEWALK | [2026-12-30-steps-on-the-sidewalk.md](2026-12-30-steps-on-the-sidewalk.md) |
 | 2026-12-31 | THE ARCHITECTURE OF MORNING | [2026-12-31-the-architecture-of-morning.md](2026-12-31-the-architecture-of-morning.md) |
 | 2026-12-31 | WEST OF THE WHARF | [2026-12-31-west-of-the-wharf.md](2026-12-31-west-of-the-wharf.md) |
+| 2027-01-01 | Patterns in Morning Light | [2027-01-01-patterns-in-morning-light.md](2027-01-01-patterns-in-morning-light.md) |
+| 2027-01-01 | SUNLIGHT ON THE KEYS | [2027-01-01-sunlight-on-the-keys.md](2027-01-01-sunlight-on-the-keys.md) |
